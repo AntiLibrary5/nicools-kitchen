@@ -33,25 +33,25 @@ I always put so much effort in writing an irrelevant intro to my recipe. So toda
 
 ## Instructions
 
-1. Apparently stretching is useless, so this time, we'll skip this step
-2. Cut the carrots into small small small cubes, just like may hariri cuts her onions for her tabbouleh 
-3. Dice the onions into small small small, just like you did with the carrots 
-4. Crush your garlic, actually garlics, because they're two
+1. Apparently stretching is useless, so this time, we'll skip this step.
+2. Cut the carrots into small small small cubes, just like may hariri cuts her onions for her tabbouleh.
+3. Dice the onions into small small small, just like you did with the carrots.
+4. Crush your garlic, actually garlics, because they're two.
 5. Do the same with the broccoli. FYI, get raw broccoli and not the frozen precooked ones. Thanks for listening (actually for reading). 
-6. Now in a pot, out some olive oil, and add your minced meat
-7. As they cook, only add salt and black pepper, and wait for your meat to brown (we don't want the greyish color). Having burning signs from the meat on your put is ideal. 
+6. Now in a pot, put some olive oil, and add your minced meat, once heated.
+7. As they cook, only add salt and black pepper, and wait for your meat to brown (we don't want the greyish color). Having burning signs from the meat inside your pot is ideal. 
 8. Remove the cooked beef. 
 9. In the same pot, redrizzle some olive oil, and add ALLLLLL the veggies: onion, garlics, carrots, broccoli. In case you forgot what the veggies were. 
-10. As they cook, add salt, black pepper, chilli flakes, and any herb you like (rosemary or thym or basil or hash)
+10. As they cook, add salt, black pepper, chilli flakes, and any herb you like (rosemary or thym or basil or hash).
 11. Spill the first half of the wine on the veggies, and the other half on something else. 
-12. Now cook the veggies till the wine evaporates (fyi, water evaporates at 100C, but not sure for wine, google it if it's gonna keep you awake at night). 
-13. So for the amateurs like myself (I'm just being nice, I obviously mean YOU), the veggies are to cook for 13 minutes (but like don't take it literally, maybe less maybe more)
-14. Now add the flour on your veggies and misk for a bit
-15. Add your beef cubes, and your boiling water and let everything cook together for around 15 minutes 
-16. Half way into the 15 minutes, add the gnocchi and continue cooking (at this point, the dish is cooking itself, and you're just watching) 
-17. Add the minced beef back
-18. Add the cooking cream 
-19. Cook until they boil again and thicken a bit more 
+12. Now cook the veggies till the wine evaporates (fyi, water evaporates at 100C, but not sure for wine, google it if it's gonna keep you up at night). 
+13. So for the amateurs like myself (I'm just being nice, I obviously mean YOU), the veggies are to cook for 13 minutes (but like don't take it literally, maybe less maybe more).
+14. Now add the flour on your veggies and give them a quick mix.
+15. Add your beef cubes, and your boiling water and let everything cook together for around 15 minutes.
+16. Half way into the 15 minutes, add the gnocchi and continue cooking (at this point, the dish is cooking itself, and you're just watching).
+17. Add the minced beef back.
+18. Add the cooking cream.
+19. Cook until they boil again and thicken a bit more.
 20. Addddd the parmesan and turn off the heat. 
 21. Shit this was long and boring, but serve yourself. Good job, you just made a good soup. 
 
