@@ -9,7 +9,7 @@ video_link: "I was super tired, I forgot that I film recipes for a living"
 tags: [Non Vegetarian] 
 ---
 
-On November 29th, 2026, she asked me what day it was....it was Beirut Marathon Day! Woke up at 4, ate 6 bananas and 3 pancakes, drank 2L of gatorade and ran my first 21KM! After running for three hours straight, I decided that the best way to comeback from his is to cook a shrimp pesto pasta, like the one they make in Michelin starred restaurants in Kousba.
+On November 29th, 2026, she asked me what day it was....it was Beirut Marathon Day! Woke up at 4, ate 6 bananas and 3 pancakes, drank 2L of gatorade and ran my first 21KM! After running for three hours straight, I decided that the best way to comeback from this is to cook a shrimp pesto pasta, like the one they make in Michelin starred restaurants in Kousba.
 
 ## Ingredients
 
